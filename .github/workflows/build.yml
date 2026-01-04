@@ -17,8 +17,8 @@ jobs:
     - name: Install GCC
       run: sudo apt update && sudo apt install -y gcc
 
-    - name: Compile
-      run: gcc main.c -o main
+    - name: Compile with warnings
+      run: gcc -Wall -Wextra -Werror main.c -o main
 
     - name: Run
       run: ./main
